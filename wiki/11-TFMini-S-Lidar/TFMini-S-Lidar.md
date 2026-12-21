@@ -24,9 +24,9 @@ Performance characteristics are:
   - Refresh params in the L431 and then also set:
     - RNGFND_BAUDRATE=115200
     - RNGFND_PORT=2
-    - RNGFND_GNDCLEAR=set to distance in centimeters that your rangefinder reads to the ground.
-    - RNGFND_MAX_CM=600
-    - RNGFND_MIN_CM=10
+    - RNGFND_GNDCLR=0.29 set to distance in centimeters that your rangefinder reads to the ground.
+    - RNGFND_MAX=6
+    - RNGFND_MIN=0.10
   - Now go into Mission Planner->Config->Full Parameter List
     - Set RNGFND2_TYPE=24
 - If you are going to setup multiple rangefinders, then you must open the DroneCAN parameters for the device and set the CAN node ID to a unique number. Then you must set RNGFND1_ADDR to the node ID you assigned to the L431 device. For example I used 45 for my TFMini-S and 46 for my HereFlow rangefinder. Dont use an ID for an existing device listed in the Setup->Optional Hardware->DroneCAN/UAVCAN list either.

@@ -25,8 +25,8 @@ This section lists all the firmware and software versions I am using in this bui
 |HereLink QGroundControl|5.0.8-5|https://github.com/CubePilot/qgroundcontrol-herelink/releases|
 |MavCam HL|2.24|https://airpixel.cz/docs/herelink-camera-control/|
 |Gremsy gTuneDesktop|1.4.9.7|https://github.com/Gremsy/gTuneDesktop/releases|
-|AP_Periph MatekL431-Rangefinder|Jun 3 2025|https://firmware.ardupilot.org/AP_Periph/stable/MatekL431-Rangefinder/|
-|AP_Periph MatekL431-Proximity|Jun 3 2025|https://firmware.ardupilot.org/AP_Periph/stable/MatekL431-Proximity/|
+|AP_Periph MatekL431-Rangefinder|4.7.D9C5097C Dec 20 2026|https://firmware.ardupilot.org/AP_Periph/stable/MatekL431-Rangefinder/|
+|AP_Periph MatekL431-Proximity|4.7.D9C5097C Dec 20 2026|https://firmware.ardupilot.org/AP_Periph/stable/MatekL431-Proximity/|
 |Mission Planner|Latest Beta Release|https://ardupilot.org/planner/docs/mission-planner-installation.html|
 |ArduPilot Methodic Configurator|Latest Release|https://github.com/ArduPilot/MethodicConfigurator/releases|
 |Here4 GPS Firmware|1.15.9|https://github.com/CubePilot/GNSSPeriph-release/releases|
@@ -188,9 +188,9 @@ You can optionally set the DID_OPTIONS bitmask value as well for EnforceArming, 
 |Parameter Name|Value|Description|
 |---|---|---|
 |RNGFND1_TYPE|24|Type of connected rangefinder. Reboot flight controller after setting this for rest of the params to show.|
-|RNGFND1_MIN_CM|10|Minimum distance in centimeters that rangefinder can reliably read.|
-|RNGFND1_MAX_CM|200|Maximum distance in centimeters that rangefinder can reliably read.|
-|RNGFND1_GNDCLEAR|29|Optional - This parameter sets  the expected range measurement(in cm) that the range finder should return when the vehicle is on the ground.|
+|RNGFND1_MIN|0.1|Minimum distance in meters that rangefinder can reliably read.|
+|RNGFND1_MAX|2|Maximum distance in meters that rangefinder can reliably read.|
+|RNGFND1_GNDCLR|0.29|Optional - This parameter sets the expected range measurement(in meters) that the range finder should return when the vehicle is on the ground.|
 |FLOW_TYPE|6|Enable optical flow camera.|
 
 Additionally, you may wish to set the offsets of the sensors relative to the center of your Cube Orange.  Customize the value by measuring the offset from the center of your Cube Orange to the middle of the sensor.
@@ -207,17 +207,17 @@ Additionally, you may wish to set the offsets of the sensors relative to the cen
 |SERIAL4_PROTOCOL|9|What protocol Serial4 port should be used for. Change from -1 (GPS) to 9 (Lidar)|
 |SERIAL4_BAUD|115|The baud rate used for Serial4. 115200 baud.|
 |RNGFND2_TYPE|20|Type of connected rangefinder. 20=Benewake-Serial. Reboot flight controller after setting this for rest of the params to show.|
-|RNGFND2_MIN_CM|10|Minimum distance in centimeters that rangefinder can reliably read. 10 for TFminiPlus|
-|RNGFND2_MAX_CM|600|This is the distance in centimeters that the rangefinder can reliably read. 600 for outdoors.|
-|RNGFND2_GNDCLEAR|29|Optional - This parameter sets  the expected range measurement(in cm) that the range finder should return when the vehicle is on the ground.|
+|RNGFND2_MIN|0.10|Minimum distance in meters that rangefinder can reliably read. 0.10 for TFminiPlus|
+|RNGFND2_MAX|6|This is the distance in meters that the rangefinder can reliably read. 6 for outdoors.|
+|RNGFND2_GNDCLR|0.29|Optional - This parameter sets the expected range measurement(in meters) that the range finder should return when the vehicle is on the ground.|
 
 If using the Matek AP_PERIPH CAN Node L431 Board to convert your TFMini-S to a DroneCAN device, then set these instead:
 |Parameter Name|Value|Description|
 |---|---|---|
 |RNGFND2_TYPE|24|Type of connected rangefinder. 24=DroneCAN. Reboot flight controller after setting this for rest of the params to show.|
-|RNGFND2_MIN_CM|10|Minimum distance in centimeters that rangefinder can reliably read. 10 for TFminiPlus|
-|RNGFND2_MAX_CM|600|This is the distance in centimeters that the rangefinder can reliably read. 600 for outdoors.|
-|RNGFND2_GNDCLEAR|45|Optional - This parameter sets  the expected range measurement(in cm) that the range finder should return when the vehicle is on the ground.|
+|RNGFND2_MIN|0.10|Minimum distance in meters that rangefinder can reliably read. 0.10 for TFminiPlus|
+|RNGFND2_MAX|6|This is the distance in meters that the rangefinder can reliably read. 6 for outdoors.|
+|RNGFND2_GNDCLR|0.29|Optional - This parameter sets the expected range measurement(in meters) that the range finder should return when the vehicle is on the ground.|
 
 Additionally, you may wish to set the offsets of the sensors relative to the center of your Cube Orange.  Customize the value by measuring the offset from the center of your Cube Orange to the middle of the sensor.
 |Parameter Name|Value|Description|
