@@ -29,9 +29,9 @@ This section lists all the firmware and software versions I am using in this bui
 |AP_Periph MatekL431-Proximity|Jun 3 2025|https://firmware.ardupilot.org/AP_Periph/stable/MatekL431-Proximity/|
 |Mission Planner|Latest Beta Release|https://ardupilot.org/planner/docs/mission-planner-installation.html|
 |ArduPilot Methodic Configurator|Latest Release|https://github.com/ArduPilot/MethodicConfigurator/releases|
-|Here4 GPS Firmware|1.15.7|https://github.com/CubePilot/GNSSPeriph-release/releases|
+|Here4 GPS Firmware|1.15.9|https://github.com/CubePilot/GNSSPeriph-release/releases|
 |Tattu TA3200 LiPo Charger Firmware|5/28/2025, v1.4.2|https://www.grepow.com/downloads.html|
-|LightWare Studio|1.21.17|https://lightwarelidar.com/resources-software/|
+|LightWare Studio|1.22.2|https://lightwarelidar.com/resources-software/|
 |LightWare SF45 Firmware|External (Motor Controller) 1.3.0 / Internal (LiDAR) 1.1.2|Use LightWare Studio to get latest|
 
 
