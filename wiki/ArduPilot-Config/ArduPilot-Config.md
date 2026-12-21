@@ -21,7 +21,7 @@ This section lists all the firmware and software versions I am using in this bui
 |---|---|---|
 |ArduCopter|4.6.3|https://custom.ardupilot.org/|
 |Gremsy T7 Gimbal|7.8.7|https://github.com/Gremsy/T7-Firmware/releases|
-|AirPixel Air Commander Entire R3|2.038|https://airpixel.cz/docs/firmware-update/|
+|AirPixel Air Commander Entire R3|2.043|https://airpixel.cz/docs/firmware-update/|
 |HereLink QGroundControl|5.0.8-5|https://github.com/CubePilot/qgroundcontrol-herelink/releases|
 |MavCam HL|2.24|https://airpixel.cz/docs/herelink-camera-control/|
 |Gremsy gTuneDesktop|1.4.9.7|https://github.com/Gremsy/gTuneDesktop/releases|
