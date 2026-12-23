@@ -1,5 +1,5 @@
 {
-    "Format version": 1,
+    "Format version": 2,
     "Components": {
         "Flight Controller": {
             "Product": {
@@ -10,7 +10,7 @@
             },
             "Firmware": {
                 "Type": "ArduCopter",
-                "Version": "4.7.0"
+                "Version": "4.7.1"
             },
             "Specifications": {
                 "MCU Series": ""
@@ -129,6 +129,16 @@
             },
             "Notes": ""
         },
+        "Rangefinder": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": ""
+            },
+            "FC Connection": {
+                "Type": "None",
+                "Protocol": "None"
+            }
+        },
         "RC Controller": {
             "Product": {
                 "Manufacturer": "",
@@ -190,5 +200,5 @@
             "Notes": ""
         }
     },
-    "Program version": "4.4.2"
+    "Program version": "5.2.4"
 }
